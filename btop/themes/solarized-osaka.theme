@@ -1,0 +1,58 @@
+# Solarized Osaka for btop: same palette as Neovim (craftzdog/solarized-osaka.nvim),
+# Ghostty, herdr, opencode, pi and lazygit.
+
+# Background is drawn only if theme_background = true (kept off so Ghostty's opacity shows)
+theme[main_bg]="#001419"
+theme[main_fg]="#839395"
+theme[title]="#adb8b8"
+theme[hi_fg]="#ca4c16"
+theme[selected_bg]="#063540"
+theme[selected_fg]="#ffbf00"
+theme[inactive_fg]="#586e74"
+theme[graph_text]="#9fabad"
+theme[meter_bg]="#063540"
+theme[proc_misc]="#849900"
+
+# Box outlines and dividers
+theme[cpu_box]="#586e74"
+theme[mem_box]="#586e74"
+theme[net_box]="#586e74"
+theme[proc_box]="#586e74"
+theme[div_line]="#063540"
+
+# Gradients: start -> mid -> end
+theme[temp_start]="#268bd3"
+theme[temp_mid]="#6d72c5"
+theme[temp_end]="#db302d"
+
+theme[cpu_start]="#849900"
+theme[cpu_mid]="#b28500"
+theme[cpu_end]="#ca4c16"
+
+theme[free_start]="#2c3300"
+theme[free_mid]=""
+theme[free_end]="#849900"
+
+theme[cached_start]="#155079"
+theme[cached_mid]=""
+theme[cached_end]="#47adf5"
+
+theme[available_start]="#664d00"
+theme[available_mid]=""
+theme[available_end]="#ffbf00"
+
+theme[used_start]="#57100f"
+theme[used_mid]=""
+theme[used_end]="#f55350"
+
+theme[download_start]="#25285b"
+theme[download_mid]="#6d72c5"
+theme[download_end]="#9ca0ed"
+
+theme[upload_start]="#541232"
+theme[upload_mid]="#d23681"
+theme[upload_end]="#f254a1"
+
+theme[process_start]="#1a6365"
+theme[process_mid]="#29a298"
+theme[process_end]="#2beede"

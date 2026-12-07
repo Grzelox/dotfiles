@@ -60,7 +60,8 @@ To track a new config, add a line to `configs.txt` (`<repo path> | <path relativ
 | `neovim/` | `~/.config/nvim/` | LazyVim config |
 | `vscode/settings.json` | `~/Library/Application Support/Code/User/settings.json` | |
 | `vscode/extensions.txt` | *(installed with `--vscode`)* | Output of `code --list-extensions` |
-| `btop/btop.conf` | `~/.config/btop/btop.conf` | |
+| `btop/btop.conf` | `~/.config/btop/btop.conf` | `solarized-osaka` theme, truecolor, transparent background |
+| `btop/themes/` | `~/.config/btop/themes/` | Solarized Osaka btop theme |
 | `herdr/config.toml` | `~/.config/herdr/config.toml` | `terminal` theme (follows Ghostty), agent panel options |
 | `lazygit/config.yml` | `~/Library/Application Support/lazygit/config.yml` | Solarized Osaka colors for standalone lazygit |
 | `opencode/` | `~/.config/opencode/` | Linked file by file, see below |
@@ -78,7 +79,7 @@ LazyVim configuration: `init.lua`, `lua/config/`, `lua/plugins/` (colorscheme, p
 
 ## Theme
 
-Everything uses Solarized Osaka. Ghostty holds the palette; herdr (`terminal`) and opencode (`system`) read it from the terminal. Neovim, pi and lazygit set the same hex values themselves. To change theme, edit `ghostty/config`, `neovim/lua/plugins/colorscheme.lua`, `pi/settings.json` and `lazygit/config.yml`.
+Everything uses Solarized Osaka. Ghostty holds the palette; herdr (`terminal`) and opencode (`system`) read it from the terminal. Neovim, pi, lazygit and btop set the same hex values themselves. To change theme, edit `ghostty/config`, `neovim/lua/plugins/colorscheme.lua`, `pi/settings.json`, `lazygit/config.yml` and `btop/btop.conf`.
 
 ## OpenCode
 

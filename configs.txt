@@ -15,6 +15,7 @@ ghostty/themes                      | .config/ghostty/themes
 neovim                              | .config/nvim
 vscode/settings.json                | Library/Application Support/Code/User/settings.json
 btop/btop.conf                      | .config/btop/btop.conf
+btop/themes                         | .config/btop/themes
 herdr/config.toml                   | .config/herdr/config.toml
 lazygit/config.yml                  | Library/Application Support/lazygit/config.yml
 opencode/opencode.json              | .config/opencode/opencode.json
