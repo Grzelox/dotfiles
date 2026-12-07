@@ -1,6 +1,6 @@
 {
   "lastChangelogVersion": "0.87.0",
-  "theme": "dark",
+  "theme": "solarized-osaka",
   "defaultProvider": "openrouter",
   "defaultModel": "moonshotai/kimi-k2.6"
 }

@@ -13,7 +13,7 @@ echo "Installing pi config from ${DOTFILES_PI_DIR}"
 mkdir -p "${PI_AGENT_DIR}"
 
 # Link directories
-for dir in extensions prompts skills; do
+for dir in extensions prompts skills themes; do
     src="${DOTFILES_PI_DIR}/${dir}"
     dest="${PI_AGENT_DIR}/${dir}"
 
