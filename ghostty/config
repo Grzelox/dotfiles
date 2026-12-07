@@ -1,2 +1,15 @@
-theme = Kanagawa Wave
+# Palette: Solarized Osaka (same as Neovim). Files in ./themes come from
+# craftzdog/solarized-osaka.nvim extras. herdr and opencode follow this palette.
+theme = solarized-osaka-dark
 font-family = Ioskeley Mono Term
+
+# craftzdog-style glass look; Neovim is transparent so it shows through
+background-opacity = 0.9
+background-blur-radius = 20
+window-padding-x = 8
+window-padding-y = 8
+cursor-style = block
+
+# Option works as Alt in nvim / lazygit / herdr keybinds
+macos-option-as-alt = left
+shell-integration-features = ssh-env,ssh-terminfo

@@ -1,6 +1,6 @@
 onboarding = false
 [theme]
-name = "rose-pine"
+name = "terminal" # follow Ghostty palette (Solarized Osaka)
 
 auto_switch = false
 [ui]
